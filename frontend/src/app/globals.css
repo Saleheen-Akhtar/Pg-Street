@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+@import "tailwindcss";
+
+:root {
+  --background: #fcfaf8;
+  --foreground: #1b160e;
+}
+
+@theme inline {
+  --font-display: var(--font-epilogue), sans-serif;
+  --font-body: var(--font-epilogue), sans-serif;
+
+  --color-primary: #e89c2c;
+  --color-primary-dark: #c27d1a;
+  --color-background-light: #fcfaf8;
+  --color-background-dark: #1b160e;
+  --color-warm-cream: #F9F5EC;
+  --color-accent-gold: #F2B705;
+  --color-text-main: #1b160e;
+  --color-text-secondary: #977a4e;
+  --color-leaf-green: #5E8C61;
+}
+
+@layer base {
+  body {
+    @apply bg-background-light text-text-main font-display antialiased;
+  }
+}
+
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  display: inline-block;
+  line-height: 1;
+  text-transform: none;
+  letter-spacing: normal;
+  word-wrap: normal;
+  white-space: nowrap;
+  direction: ltr;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  -moz-osx-font-smoothing: grayscale;
+  font-feature-settings: 'liga';
+
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 24
+}
